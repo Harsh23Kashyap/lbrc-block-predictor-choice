@@ -1,0 +1,129 @@
+{
+ "validator": "validate/validate_eval.py",
+ "inputs": {
+  "results/runs/rerun-1/fields.jsonl": "43516a31854695d2e4a340e8a7e40af716a4f69f8aeaed35661285cb69fbde9d",
+  "results/runs/rerun-1/progress.jsonl": "90d9e897138b2eb61cd8b5a4cd10ceeb3874c54c22890786259a38226ac4543c",
+  "results/analysis-eval-1.json": "fd81af8ba3dd07064481f3175def808382719a977490bbea53ca617082078418"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "row count is 2 families x 30 seeds x 3 targets = 180",
+   "ok": true,
+   "detail": "180 rows"
+  },
+  {
+   "name": "no duplicate (family, seed, target) rows",
+   "ok": true,
+   "detail": "180 unique of 180"
+  },
+  {
+   "name": "membership: exactly seeds 0 to 29 per family and target, no development seeds",
+   "ok": true,
+   "detail": "missing 0, extra 0"
+  },
+  {
+   "name": "row order matches progress.jsonl (family, seed) order with targets 1e-4, 1e-5, 1e-6",
+   "ok": true,
+   "detail": "60 progress lines"
+  },
+  {
+   "name": "identity cr x bytes = 64^3 x 4 raw bytes for every method and row",
+   "ok": true,
+   "detail": "0 mismatches"
+  },
+  {
+   "name": "no block above the NRMSE target (recount)",
+   "ok": true,
+   "detail": "0 violations"
+  },
+  {
+   "name": "target_violations recount equals reported",
+   "ok": true,
+   "detail": "recount 0, reported 0"
+  },
+  {
+   "name": "select_choices has 64 entries in {lorenzo, identity}",
+   "ok": true,
+   "detail": "0 bad rows"
+  },
+  {
+   "name": "select bytes at most the better single coder plus 64 flag bytes",
+   "ok": true,
+   "detail": "0 rows over"
+  },
+  {
+   "name": "primary mixed mean, interval, n and positive count match reported",
+   "ok": true,
+   "detail": "mean 0.041976, ci 0.040485 to 0.043467, 30 of 30 positive"
+  },
+  {
+   "name": "primary smooth summary matches reported",
+   "ok": true,
+   "detail": "mean -0.000195"
+  },
+  {
+   "name": "choice agreement with noisy-half mask matches reported",
+   "ok": true,
+   "detail": "1.0000"
+  },
+  {
+   "name": "all 6 secondary summaries match reported",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all 6 LBRC CR over stand-in CR ratios match reported",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "verdict recomputed from sealed rules matches reported",
+   "ok": true,
+   "detail": "mechanism supported"
+  },
+  {
+   "name": "sealed files still match freeze.json hashes",
+   "ok": true,
+   "detail": "11 of 11 match"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "swap two rows (reorder)",
+   "rejected": true
+  },
+  {
+   "name": "lower one select byte count (score change)",
+   "rejected": true
+  },
+  {
+   "name": "replace seed 0 with development seed 1000 (membership change)",
+   "rejected": true
+  },
+  {
+   "name": "drop the last field (membership change)",
+   "rejected": true
+  },
+  {
+   "name": "flip one row's family label mixed to smooth (label flip)",
+   "rejected": true
+  },
+  {
+   "name": "flip one block choice identity to lorenzo (label flip)",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.041975835493726965,
+  "primary_ci95": [
+   0.040484928101023,
+   0.04346674288643093
+  ],
+  "mixed_positive": 30,
+  "smooth_mean": -0.0001949422316683158,
+  "agreement_mean": 1.0,
+  "target_violations": 0,
+  "verdict": "mechanism supported"
+ }
+}

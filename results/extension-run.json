@@ -1,0 +1,14 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/receipt.py ./results/receipts/eval-1.json.gz -- ./environment/.venv/bin/python ./scripts/run_extension.py eval-1",
+ "started": "2026-12-02T09:28:41+0530",
+ "finished": "2026-12-02T09:30:40+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/runs/eval-1/fields.jsonl",
+  "results/runs/eval-1/progress.jsonl",
+  "results/analysis-eval-1.json",
+  "results/eval-1.log"
+ ],
+ "receipts": 2
+}

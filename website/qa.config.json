@@ -1,0 +1,100 @@
+{
+ "base": "/",
+ "readySelector": "#app[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "storageKeys": [
+  "lbrc-blockselect-prefs"
+ ],
+ "steps": [
+  {
+   "name": "choose smooth family",
+   "actions": [
+    {
+     "select": [
+      "#family",
+      "smooth"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#lattice-h",
+      "Smooth field"
+     ]
+    },
+    {
+     "text": [
+      "#agree",
+      "of 64 blocks"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "choose mixed seed 7 at 1e-6",
+   "actions": [
+    {
+     "select": [
+      "#family",
+      "mixed"
+     ]
+    },
+    {
+     "select": [
+      "#seed",
+      "7"
+     ]
+    },
+    {
+     "select": [
+      "#tau",
+      "0.000001"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#lattice-h",
+      "seed 7, NRMSE 1e-6"
+     ]
+    },
+    {
+     "text": [
+      "#chart-cap",
+      "1e-6"
+     ]
+    },
+    {
+     "count": [
+      "#lattice .cell",
+      64
+     ]
+    }
+   ]
+  },
+  {
+   "name": "open methods",
+   "actions": [
+    {
+     "click": "details summary"
+    }
+   ],
+   "expect": [
+    {
+     "visible": "details[open] p"
+    }
+   ]
+  }
+ ],
+ "export": {
+  "trigger": "#export",
+  "checker": "python3 website/tools/check_export.py {file}"
+ },
+ "colorSchemes": [
+  "dark"
+ ],
+ "minTabStops": 8
+}

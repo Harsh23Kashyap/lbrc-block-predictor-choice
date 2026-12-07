@@ -1,0 +1,2322 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On the mixed family, per-block predictor selection coded fewer bytes than the per-field control on 30 of 30 fields at NRMSE 1e-5, with a mean saving of 4.2% (95% interval 4.05% to 4.35%).",
+   "display_values": [
+    "30",
+    "30",
+    "1e-5",
+    "4.2%",
+    "4.05%",
+    "4.35%",
+    "0.0420",
+    "0.0405",
+    "0.0435"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The blocks that chose no prediction matched the noisy half of the volume with a mean agreement of 1.0 over 30 fields.",
+   "display_values": [
+    "1.0",
+    "30",
+    "0.9"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "On the smooth family the mean saving was -0.02%, inside the 0.5% tie margin, with 0 of 30 fields above zero.",
+   "display_values": [
+    "-0.02%",
+    "-0.0002",
+    "0.5%",
+    "0.005",
+    "0",
+    "30"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Mixed family savings at the other targets were 5.75% at NRMSE 1e-4 and 3.31% at 1e-6, 30 of 30 fields above zero at each.",
+   "display_values": [
+    "5.75%",
+    "0.0575",
+    "1e-4",
+    "3.31%",
+    "0.0331",
+    "1e-6",
+    "30"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "LBRC beat the PCA stand-in for GAE by 3.0% to 7.0% on all 6 family and target cells; the paper reports 30% to 60% against the real GAE, so the ordering matches and the size does not.",
+   "display_values": [
+    "3.0%",
+    "7.0%",
+    "1.030",
+    "1.070",
+    "6",
+    "30%",
+    "60%"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "0 of 180 rows had a block over its NRMSE target.",
+   "display_values": [
+    "0",
+    "180"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "An independent validator passed 16 of 16 checks and rejected 6 of 6 planted corruptions; a clean rerun gave all 180 rows identical.",
+   "display_values": [
+    "16",
+    "6",
+    "180"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "Verdict under the sealed rules: mechanism supported, on synthetic 64 by 64 by 64 fields only.",
+   "display_values": [
+    "64"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "family": "mixed",
+   "seed": 0,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 301819,
+    "identity": 328724,
+    "select": 286752,
+    "pca": 314951
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 0,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 412076,
+    "identity": 438804,
+    "select": 396976,
+    "pca": 425418
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 0,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 522411,
+    "identity": 549215,
+    "select": 507347,
+    "pca": 535667
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 1,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 300821,
+    "identity": 323387,
+    "select": 281914,
+    "pca": 317064
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 1,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 411116,
+    "identity": 433931,
+    "select": 392251,
+    "pca": 427440
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 1,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 521412,
+    "identity": 544130,
+    "select": 502498,
+    "pca": 537650
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 2,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 297524,
+    "identity": 321778,
+    "select": 279232,
+    "pca": 314158
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 2,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 407720,
+    "identity": 431730,
+    "select": 389294,
+    "pca": 424463
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 2,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 518235,
+    "identity": 542063,
+    "select": 499773,
+    "pca": 534765
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 3,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 297261,
+    "identity": 322264,
+    "select": 279968,
+    "pca": 312525
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 3,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 407518,
+    "identity": 432223,
+    "select": 390257,
+    "pca": 422770
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 3,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 517597,
+    "identity": 542600,
+    "select": 500377,
+    "pca": 533134
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 4,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 300429,
+    "identity": 326773,
+    "select": 283562,
+    "pca": 315434
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 4,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 410731,
+    "identity": 436713,
+    "select": 393676,
+    "pca": 425914
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 4,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 520868,
+    "identity": 547408,
+    "select": 503972,
+    "pca": 536256
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 5,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 297466,
+    "identity": 322362,
+    "select": 279347,
+    "pca": 314172
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 5,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 407572,
+    "identity": 432863,
+    "select": 389412,
+    "pca": 424507
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 5,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 517928,
+    "identity": 542878,
+    "select": 499729,
+    "pca": 534719
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 6,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 301944,
+    "identity": 329256,
+    "select": 285914,
+    "pca": 315659
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 6,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 412180,
+    "identity": 439552,
+    "select": 396243,
+    "pca": 426137
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 6,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 522602,
+    "identity": 549961,
+    "select": 506569,
+    "pca": 536368
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 7,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 299944,
+    "identity": 323246,
+    "select": 282413,
+    "pca": 315473
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 7,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 410091,
+    "identity": 433596,
+    "select": 392621,
+    "pca": 425579
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 7,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 520563,
+    "identity": 544165,
+    "select": 503127,
+    "pca": 535901
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 8,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 295052,
+    "identity": 322014,
+    "select": 277701,
+    "pca": 311256
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 8,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 405389,
+    "identity": 432393,
+    "select": 388138,
+    "pca": 421374
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 8,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 515472,
+    "identity": 542478,
+    "select": 498247,
+    "pca": 531931
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 9,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 298893,
+    "identity": 325299,
+    "select": 280597,
+    "pca": 315963
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 9,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 409083,
+    "identity": 435537,
+    "select": 390734,
+    "pca": 426277
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 9,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 519421,
+    "identity": 545611,
+    "select": 500894,
+    "pca": 536536
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 10,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 300325,
+    "identity": 325651,
+    "select": 282768,
+    "pca": 316052
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 10,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 410588,
+    "identity": 436237,
+    "select": 392929,
+    "pca": 426396
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 10,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 520826,
+    "identity": 546229,
+    "select": 503130,
+    "pca": 536565
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 11,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 306091,
+    "identity": 336130,
+    "select": 291973,
+    "pca": 317966
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 11,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 416331,
+    "identity": 446430,
+    "select": 402274,
+    "pca": 428450
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 11,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 526662,
+    "identity": 556918,
+    "select": 512640,
+    "pca": 538850
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 12,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 303052,
+    "identity": 328968,
+    "select": 286656,
+    "pca": 316920
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 12,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 413354,
+    "identity": 439345,
+    "select": 397100,
+    "pca": 427264
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 12,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 523567,
+    "identity": 549561,
+    "select": 507319,
+    "pca": 537575
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 13,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 299533,
+    "identity": 324372,
+    "select": 281967,
+    "pca": 315312
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 13,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 409736,
+    "identity": 434545,
+    "select": 392060,
+    "pca": 425530
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 13,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 519776,
+    "identity": 544924,
+    "select": 502341,
+    "pca": 535967
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 14,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 302859,
+    "identity": 328355,
+    "select": 285536,
+    "pca": 317121
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 14,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 412810,
+    "identity": 438665,
+    "select": 395558,
+    "pca": 427496
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 14,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 523219,
+    "identity": 548970,
+    "select": 506130,
+    "pca": 537734
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 15,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 298145,
+    "identity": 322900,
+    "select": 279960,
+    "pca": 313941
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 15,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 408199,
+    "identity": 432949,
+    "select": 389878,
+    "pca": 424307
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 15,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 518523,
+    "identity": 543221,
+    "select": 500328,
+    "pca": 534621
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 16,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 300169,
+    "identity": 325964,
+    "select": 282373,
+    "pca": 316186
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 16,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 410497,
+    "identity": 436161,
+    "select": 392801,
+    "pca": 426625
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 16,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 520706,
+    "identity": 546662,
+    "select": 502933,
+    "pca": 536761
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 17,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 295711,
+    "identity": 321793,
+    "select": 277958,
+    "pca": 312987
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 17,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 405866,
+    "identity": 432080,
+    "select": 388193,
+    "pca": 423195
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 17,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 516113,
+    "identity": 542108,
+    "select": 498431,
+    "pca": 533571
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 18,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 298497,
+    "identity": 323048,
+    "select": 280441,
+    "pca": 315518
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 18,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 408746,
+    "identity": 433038,
+    "select": 390608,
+    "pca": 425917
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 18,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 518908,
+    "identity": 543068,
+    "select": 500719,
+    "pca": 536288
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 19,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 299924,
+    "identity": 326004,
+    "select": 282095,
+    "pca": 315216
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 19,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 409993,
+    "identity": 436295,
+    "select": 392206,
+    "pca": 425764
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 19,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 520314,
+    "identity": 546562,
+    "select": 502654,
+    "pca": 536144
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 20,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 297419,
+    "identity": 322861,
+    "select": 278462,
+    "pca": 313559
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 20,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 407409,
+    "identity": 433022,
+    "select": 388579,
+    "pca": 423956
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 20,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 517704,
+    "identity": 543388,
+    "select": 498950,
+    "pca": 534147
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 21,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 300949,
+    "identity": 329208,
+    "select": 286566,
+    "pca": 313711
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 21,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 411215,
+    "identity": 439578,
+    "select": 396770,
+    "pca": 424207
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 21,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 521400,
+    "identity": 549930,
+    "select": 506881,
+    "pca": 534427
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 22,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 294149,
+    "identity": 317029,
+    "select": 274221,
+    "pca": 311370
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 22,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 404323,
+    "identity": 427549,
+    "select": 384504,
+    "pca": 421659
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 22,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 514377,
+    "identity": 537470,
+    "select": 494493,
+    "pca": 532032
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 23,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 301936,
+    "identity": 326172,
+    "select": 285481,
+    "pca": 317194
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 23,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 412305,
+    "identity": 436514,
+    "select": 395874,
+    "pca": 427430
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 23,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 522445,
+    "identity": 546621,
+    "select": 506104,
+    "pca": 537797
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 24,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 298665,
+    "identity": 323152,
+    "select": 279741,
+    "pca": 316141
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 24,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 408988,
+    "identity": 433615,
+    "select": 390129,
+    "pca": 426492
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 24,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 518932,
+    "identity": 543949,
+    "select": 500167,
+    "pca": 536676
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 25,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 302017,
+    "identity": 330834,
+    "select": 287798,
+    "pca": 314556
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 25,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 412513,
+    "identity": 441313,
+    "select": 398402,
+    "pca": 424894
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 25,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 522636,
+    "identity": 551486,
+    "select": 508532,
+    "pca": 535401
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 26,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 303859,
+    "identity": 332901,
+    "select": 290037,
+    "pca": 315305
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 26,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 414314,
+    "identity": 443246,
+    "select": 400481,
+    "pca": 425533
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 26,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 524440,
+    "identity": 553291,
+    "select": 510797,
+    "pca": 535883
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 27,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 300524,
+    "identity": 326928,
+    "select": 282689,
+    "pca": 316611
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 27,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 410685,
+    "identity": 437119,
+    "select": 393063,
+    "pca": 426953
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 27,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 520851,
+    "identity": 547426,
+    "select": 503155,
+    "pca": 537312
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 28,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 294702,
+    "identity": 316456,
+    "select": 274891,
+    "pca": 312188
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 28,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 404923,
+    "identity": 427026,
+    "select": 385259,
+    "pca": 422738
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 28,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 515098,
+    "identity": 536592,
+    "select": 495160,
+    "pca": 533061
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 29,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 300443,
+    "identity": 327854,
+    "select": 284506,
+    "pca": 314297
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 29,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 410946,
+    "identity": 438404,
+    "select": 395060,
+    "pca": 424658
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "mixed",
+   "seed": 29,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 521186,
+    "identity": 548524,
+    "select": 505285,
+    "pca": 535057
+   },
+   "choices": "00000000000000000000000000000000LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 0,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 221298,
+    "identity": 306684,
+    "select": 221362,
+    "pca": 236104
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 0,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 331337,
+    "identity": 416996,
+    "select": 331401,
+    "pca": 346325
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 0,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 441893,
+    "identity": 527478,
+    "select": 441957,
+    "pca": 456549
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 1,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 212978,
+    "identity": 294168,
+    "select": 213042,
+    "pca": 227715
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 1,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 323213,
+    "identity": 404917,
+    "select": 323277,
+    "pca": 337733
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 1,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 433621,
+    "identity": 514962,
+    "select": 433685,
+    "pca": 448112
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 2,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 207509,
+    "identity": 293328,
+    "select": 207573,
+    "pca": 222176
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 2,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 317567,
+    "identity": 402927,
+    "select": 317631,
+    "pca": 332341
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 2,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 428125,
+    "identity": 513256,
+    "select": 428189,
+    "pca": 442659
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 3,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 209741,
+    "identity": 295070,
+    "select": 209805,
+    "pca": 224543
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 3,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 319866,
+    "identity": 405030,
+    "select": 319930,
+    "pca": 334695
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 3,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 430223,
+    "identity": 515415,
+    "select": 430287,
+    "pca": 444987
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 4,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 216477,
+    "identity": 302599,
+    "select": 216541,
+    "pca": 231438
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 4,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 326667,
+    "identity": 412821,
+    "select": 326731,
+    "pca": 341724
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 4,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 436982,
+    "identity": 523591,
+    "select": 437046,
+    "pca": 451944
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 5,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 205774,
+    "identity": 292661,
+    "select": 205838,
+    "pca": 220739
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 5,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 315911,
+    "identity": 403523,
+    "select": 315975,
+    "pca": 330901
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 5,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 426104,
+    "identity": 513104,
+    "select": 426168,
+    "pca": 441121
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 6,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 220279,
+    "identity": 306028,
+    "select": 220343,
+    "pca": 235136
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 6,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 330493,
+    "identity": 416177,
+    "select": 330557,
+    "pca": 345436
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 6,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 440746,
+    "identity": 526457,
+    "select": 440810,
+    "pca": 455801
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 7,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 215351,
+    "identity": 298365,
+    "select": 215415,
+    "pca": 230243
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 7,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 325504,
+    "identity": 408569,
+    "select": 325568,
+    "pca": 340481
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 7,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 435904,
+    "identity": 519358,
+    "select": 435968,
+    "pca": 450669
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 8,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 208299,
+    "identity": 296569,
+    "select": 208363,
+    "pca": 223377
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 8,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 318411,
+    "identity": 406776,
+    "select": 318475,
+    "pca": 333618
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 8,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 428584,
+    "identity": 516900,
+    "select": 428648,
+    "pca": 443779
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 9,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 208882,
+    "identity": 295606,
+    "select": 208946,
+    "pca": 223668
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 9,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 319199,
+    "identity": 405815,
+    "select": 319263,
+    "pca": 334133
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 9,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 429309,
+    "identity": 515899,
+    "select": 429373,
+    "pca": 444308
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 10,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 213710,
+    "identity": 298982,
+    "select": 213774,
+    "pca": 228901
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 10,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 323927,
+    "identity": 409624,
+    "select": 323991,
+    "pca": 338929
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 10,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 434321,
+    "identity": 519664,
+    "select": 434385,
+    "pca": 449271
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 11,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 229322,
+    "identity": 316481,
+    "select": 229386,
+    "pca": 244265
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 11,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 339309,
+    "identity": 426796,
+    "select": 339373,
+    "pca": 354577
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 11,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 449634,
+    "identity": 537120,
+    "select": 449698,
+    "pca": 464801
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 12,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 219320,
+    "identity": 304052,
+    "select": 219384,
+    "pca": 234277
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 12,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 329668,
+    "identity": 414020,
+    "select": 329732,
+    "pca": 344574
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 12,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 439924,
+    "identity": 524573,
+    "select": 439988,
+    "pca": 454864
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 13,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 212832,
+    "identity": 297868,
+    "select": 212896,
+    "pca": 227710
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 13,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 322863,
+    "identity": 407882,
+    "select": 322927,
+    "pca": 337872
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 13,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 433167,
+    "identity": 518498,
+    "select": 433231,
+    "pca": 448049
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 14,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 218646,
+    "identity": 303360,
+    "select": 218710,
+    "pca": 233375
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 14,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 328669,
+    "identity": 413484,
+    "select": 328733,
+    "pca": 343584
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 14,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 439195,
+    "identity": 524047,
+    "select": 439259,
+    "pca": 453890
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 15,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 208644,
+    "identity": 294342,
+    "select": 208708,
+    "pca": 223360
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 15,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 318668,
+    "identity": 404873,
+    "select": 318732,
+    "pca": 333672
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 15,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 429130,
+    "identity": 514729,
+    "select": 429194,
+    "pca": 443802
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 16,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 212837,
+    "identity": 298980,
+    "select": 212901,
+    "pca": 227792
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 16,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 322894,
+    "identity": 408884,
+    "select": 322958,
+    "pca": 337942
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 16,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 433358,
+    "identity": 519753,
+    "select": 433422,
+    "pca": 448160
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 17,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 204332,
+    "identity": 292659,
+    "select": 204396,
+    "pca": 219255
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 17,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 314212,
+    "identity": 403001,
+    "select": 314276,
+    "pca": 329451
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 17,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 424614,
+    "identity": 512665,
+    "select": 424678,
+    "pca": 439778
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 18,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 207157,
+    "identity": 293543,
+    "select": 207221,
+    "pca": 222064
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 18,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 317239,
+    "identity": 403546,
+    "select": 317303,
+    "pca": 332327
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 18,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 427469,
+    "identity": 513900,
+    "select": 427533,
+    "pca": 442535
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 19,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 212470,
+    "identity": 299272,
+    "select": 212534,
+    "pca": 227481
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 19,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 322608,
+    "identity": 409799,
+    "select": 322672,
+    "pca": 337612
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 19,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 432984,
+    "identity": 519643,
+    "select": 433048,
+    "pca": 447838
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 20,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 207025,
+    "identity": 294334,
+    "select": 207089,
+    "pca": 221822
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 20,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 316704,
+    "identity": 404134,
+    "select": 316768,
+    "pca": 331828
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 20,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 427086,
+    "identity": 514657,
+    "select": 427150,
+    "pca": 442191
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 21,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 220884,
+    "identity": 308257,
+    "select": 220948,
+    "pca": 235865
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 21,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 331235,
+    "identity": 418779,
+    "select": 331299,
+    "pca": 346092
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 21,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 441182,
+    "identity": 529446,
+    "select": 441246,
+    "pca": 456375
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 22,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 199233,
+    "identity": 284095,
+    "select": 199297,
+    "pca": 213996
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 22,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 309253,
+    "identity": 394726,
+    "select": 309317,
+    "pca": 324134
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 22,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 419495,
+    "identity": 504740,
+    "select": 419559,
+    "pca": 434370
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 23,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 217440,
+    "identity": 301911,
+    "select": 217504,
+    "pca": 232476
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 23,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 327645,
+    "identity": 412651,
+    "select": 327709,
+    "pca": 342662
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 23,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 437913,
+    "identity": 522444,
+    "select": 437977,
+    "pca": 452859
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 24,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 205730,
+    "identity": 292055,
+    "select": 205794,
+    "pca": 220448
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 24,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 315781,
+    "identity": 402140,
+    "select": 315845,
+    "pca": 330556
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 24,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 425836,
+    "identity": 512972,
+    "select": 425900,
+    "pca": 441038
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 25,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 222221,
+    "identity": 310504,
+    "select": 222285,
+    "pca": 237240
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 25,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 332403,
+    "identity": 420847,
+    "select": 332467,
+    "pca": 347479
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 25,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 442649,
+    "identity": 531348,
+    "select": 442713,
+    "pca": 457722
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 26,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 227680,
+    "identity": 313357,
+    "select": 227744,
+    "pca": 242475
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 26,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 338088,
+    "identity": 423375,
+    "select": 338152,
+    "pca": 352774
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 26,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 448324,
+    "identity": 533681,
+    "select": 448388,
+    "pca": 463061
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 27,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 212023,
+    "identity": 299932,
+    "select": 212087,
+    "pca": 227065
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 27,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 322187,
+    "identity": 409622,
+    "select": 322251,
+    "pca": 337236
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 27,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 432407,
+    "identity": 520369,
+    "select": 432471,
+    "pca": 447539
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 28,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 200914,
+    "identity": 283771,
+    "select": 200978,
+    "pca": 215403
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 28,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 311013,
+    "identity": 394393,
+    "select": 311077,
+    "pca": 325791
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 28,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 421377,
+    "identity": 504271,
+    "select": 421441,
+    "pca": 435933
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 29,
+   "tau": 0.0001,
+   "bytes": {
+    "lorenzo": 217121,
+    "identity": 304040,
+    "select": 217185,
+    "pca": 232429
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 29,
+   "tau": 1e-05,
+   "bytes": {
+    "lorenzo": 327514,
+    "identity": 414272,
+    "select": 327578,
+    "pca": 342559
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  },
+  {
+   "family": "smooth",
+   "seed": 29,
+   "tau": 1e-06,
+   "bytes": {
+    "lorenzo": 437827,
+    "identity": 524738,
+    "select": 437891,
+    "pca": 452834
+   },
+   "choices": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  }
+ ],
+ "summary": {
+  "secondary": {
+   "mixed@0.0001": {
+    "n": 30,
+    "mean": 0.05750778473963321,
+    "ci95": [
+     0.055425699536969346,
+     0.05958986994229707
+    ],
+    "positive": 30
+   },
+   "mixed@1e-05": {
+    "n": 30,
+    "mean": 0.041975835493726965,
+    "ci95": [
+     0.040484928101023,
+     0.04346674288643093
+    ],
+    "positive": 30
+   },
+   "mixed@1e-06": {
+    "n": 30,
+    "mean": 0.033052274135747774,
+    "ci95": [
+     0.03186806398352795,
+     0.0342364842879676
+    ],
+    "positive": 30
+   },
+   "smooth@0.0001": {
+    "n": 30,
+    "mean": -0.00029582647791090986,
+    "ci95": [
+     -0.00029944977484850667,
+     -0.00029220318097331304
+    ],
+    "positive": 0
+   },
+   "smooth@1e-05": {
+    "n": 30,
+    "mean": -0.0001949422316683158,
+    "ci95": [
+     -0.00019653362650562668,
+     -0.00019335083683100492
+    ],
+    "positive": 0
+   },
+   "smooth@1e-06": {
+    "n": 30,
+    "mean": -0.0001453202593312127,
+    "ci95": [
+     -0.00014620561392879788,
+     -0.00014443490473362751
+    ],
+    "positive": 0
+   }
+  },
+  "lbrc_over_pca": {
+   "mixed@0.0001": 1.0510662066127134,
+   "mixed@1e-05": 1.0376041311696331,
+   "mixed@1e-06": 1.02978973587028,
+   "smooth@0.0001": 1.0699110627508026,
+   "smooth@1e-05": 1.046310200832345,
+   "smooth@1e-06": 1.0344041224890528
+  },
+  "verdict": "mechanism supported"
+ },
+ "data_sha256": "bd414632af7881d8aa09db706d96a0043f96381d3b2d28d3f43107d565aaf47f"
+}

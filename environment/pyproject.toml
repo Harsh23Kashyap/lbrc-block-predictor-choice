@@ -1,0 +1,5 @@
+[project]
+name = "residual-coder-repro"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["numpy==2.3.5", "pytest==8.4.2"]

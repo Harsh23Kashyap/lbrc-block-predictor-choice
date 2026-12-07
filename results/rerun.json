@@ -1,0 +1,48 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked venv (environment/uv.lock, no rebuild); python -B -s, PYTHONDONTWRITEBYTECODE=1, PYTHONNOUSERSITE=1; new run directory",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 ./environment/.venv/bin/python -B -s ./scripts/run_extension.py rerun-1",
+  "python3 -B validate/compare_rerun.py results/runs/eval-1 results/runs/rerun-1 results/rerun.json"
+ ],
+ "original": "results/runs/eval-1",
+ "rerun": "results/runs/rerun-1",
+ "compared": [
+  "family",
+  "identity.bytes",
+  "identity.cr",
+  "identity.max_block_nrmse",
+  "lorenzo.bytes",
+  "lorenzo.cr",
+  "lorenzo.max_block_nrmse",
+  "pca.bytes",
+  "pca.cr",
+  "pca.max_block_nrmse",
+  "seed",
+  "select.bytes",
+  "select.cr",
+  "select.max_block_nrmse",
+  "select_choices",
+  "tau",
+  "progress (family, seed) order",
+  "primary mean g"
+ ],
+ "excluded_fields": [
+  "progress.jsonl t (wall-clock timestamps)"
+ ],
+ "tolerances": {
+  "all fields.jsonl values": "exact",
+  "primary mean g": 1e-09
+ },
+ "primary_mean_g": {
+  "original": 0.041975835493726965,
+  "rerun": 0.041975835493726965,
+  "abs_difference": 0.0
+ },
+ "rows": {
+  "original": 180,
+  "rerun": 180
+ },
+ "matched": true,
+ "differences": []
+}

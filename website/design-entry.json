@@ -1,0 +1,9 @@
+{
+ "slug": "lbrc-block-predictor-choice",
+ "institution": "University of Florida",
+ "area": "scientific data compression",
+ "accent": "#1f7a8c",
+ "type_pairing": "Futura headings / Charter text / Menlo figures and labels",
+ "archetype": "bench sheet split: question and paper result beside our measured result, then paper half, our half, block inspector",
+ "signature": "block lattice: 64 blocks of 16 cubed as four 4 by 4 slices, each cell marked with its chosen predictor, noisy half hatched"
+}

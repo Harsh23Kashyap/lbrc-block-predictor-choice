@@ -1,0 +1,19 @@
+{
+  "paper": {"title": "Residual Modeling for High-Fidelity Learned Compression of Scientific Data", "version": "arXiv 2606.05389v2", "url": "https://arxiv.org/pdf/2606.05389v2", "pdf_sha256": "6bf157e85aebf72c94a688c97d6c4af75348483e89a27d4b4012226e4bff0a11"},
+  "depth": "express",
+  "sections_read": ["Abstract", "I Introduction", "II Related Work", "III Methodology (A Problem Formulation, B LBRC, C NGLR)", "IV Experiments (A Datasets, B Baselines, C Implementation Details, D to F Results, G Additional Analyses, H Discussion)", "V Conclusion", "Acknowledgment"],
+  "pages_total": 9,
+  "pages_read": 8,
+  "pages_skimmed": 1,
+  "skimmed": ["page 9: references list"],
+  "figures_total": 3,
+  "figures_inspected": ["Fig. 1 (caption, page 4)", "Fig. 2 (caption, page 5)", "Fig. 3 (rendered as an image, page 7)", "Table I", "Table II", "Table III"],
+  "code": {"repo": "none released", "commit": "", "license": "", "files_read": []},
+  "excluded": [{"path": "NGLR neural predictor", "reason": "needs GPU training of a 2.3e5-parameter 3D CNN per collection and target; out of the CPU time box"}, {"path": "CAESAR-V base compressor", "reason": "learned base model not released; replaced by a training-free base reconstruction"}],
+  "open_questions": [
+    "Block size used for the block-level NRMSE target is not stated.",
+    "The lossless entropy coder (LE) behind the bit-plane streams is not named.",
+    "How the GAE coefficients are quantized and counted in the bitstream is not described in this paper.",
+    "Whether the NRMSE target is checked per block or on the whole evaluated set when CR is reported is not fully explicit."
+  ]
+}

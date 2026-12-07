@@ -1,0 +1,17 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-02T09:27:45+0530",
+ "files": {
+  "PROTOCOL.md": "8fa5f72fbdfaf12d1ee1dfdd2e2e5c9b9dcf342e68db38cc129705cccda8f75a",
+  "environment/pyproject.toml": "0564454df1f47a022e3221fc808b30993475fdd7f20387efb5d0fc3a5aa20365",
+  "environment/uv.lock": "0e8e3e6d93b18d5befc9136ed74a638fcd7fe6effa42dc58d55786ad1d94fce6",
+  "scripts/_common.py": "d4fd7ba53b40bdc02742e1c1610a9db7347ae70a278c5f4c8b35c28df744d597",
+  "scripts/analyze.py": "bb76bd35d00a1d182f91cc25c4e401e70da0819cedafb7bf63e2d32edcd2a064",
+  "scripts/cohort_size.txt": "f4ccd05b3271c386ee55d9876c7450012a3b361e5065c09dc22075e38b3cc35c",
+  "scripts/run_extension.py": "af08356fa3f19aa519a1a0583e25d53c1987c7f98e73623dcf00357b6cb6ed02",
+  "src/codec.py": "6c63da194659fee642d49a35d1c4dd886fffe98d81f54decb668abe9b4594d47",
+  "src/families.py": "e99557fc1cb81bbf39a837a488a3da3e51719ff2e22ec5ffc1117b1f8cd83ab8",
+  "tests/test_codec.py": "900af20f162b85eb06c54be9a34de39c3fb1588661ca6ff7c675649618642720",
+  "tests/test_runners.py": "89b54553819dceffc02dd5051508eadce009c3ff2fe8484a0016d6e976c5346b"
+ }
+}
